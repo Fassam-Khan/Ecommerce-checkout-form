@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Try and Catch Practice</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="wrapper">
+            <div class="head">
+                <div class="logo">
+                    <img src="/Nazar-Bros-logo.webp" alt="" width="160">
+
+                </div>
+                <div class="cart">
+                    <img src="/cart.svg" alt="" width="24">
+
+                </div>
+            </div>
+
+        </div>
+
+
+    </header>
+
+    <div class="container  ">
+        <div class="main wrapper"> <!--left box-->
+            <!-- Contact  -->
+            <form onsubmit="submitted(event)">
+                <div class="contact">
+                    <div class="flex space">
+                        <h3>Contact</h3>
+                        <a href=""> Sign in</a>
+                    </div>
+                    <div>
+                        <input type="text" name="" id="email" placeholder="Email or mobile phone number">
+                        <p class="hide error " id="emailError" style="color: red; font-size: 12px; margin-top: 8px;">Enter
+                            your email</p>
+
+                    </div>
+                    <div class="flex " style="gap: 10px;">
+                        <!-- From Uiverse.io by DaniloMGutavo -->
+                        <label class="checkbox-container">
+                            <input class="custom-checkbox" checked="" type="checkbox">
+                            <span class="checkmark"> </span>
+                            <p style="font-size: 14px;">Email me with news and offers</p>
+                        </label>
+
+                    </div>
+
+                </div>
+                <!-- Delivey  -->
+                <div class="delivery">
+                    <h3>Delivery</h3>
+                    <div class="country-box">
+                        <select name="" id="">
+                            <option value="">Pakistan</option>
+                        </select>
+                        <p style="font-size: 12px; color: gray;" class="region">Country/Region</p>
+                    </div>
+                    <div class="flex gap">
+                        <div style="width: 50%;">
+                            <input type="text" name="" id="firstName" placeholder="First name">
+                            <p class="hide error " id="firstNameError" style="color: red; font-size: 12px; margin-top: 8px;">
+                                Enter your email</p>
+
+
+
+                        </div>
+                        <div style="width: 50%;">
+                            <input type="text" name="" id="lastName" placeholder="Last name">
+                            <p class="hide error" id="lastNameError" style="color: red; font-size: 12px; margin-top: 8px;">
+                                Enter your email</p>
+
+                        </div>
+
+
+
+
+                    </div>
+                    <div>
+                        <input type="text" name="" id="address" placeholder="Address">
+                        <p class="hide error " id="addressError" style="color: red; font-size: 12px; margin-top: 8px;">Enter
+                            your email</p>
+
+                    </div>
+                    <div>
+                        <input type="text" name="" id="" placeholder="Apartment,suit, etc.(optional)">
+                    </div>
+                    <div class="flex gap ">
+                        <div style="width: 50%;"> <input type="text" placeholder="City" id="city">
+                            <p class="hide error " id="cityError" style="color: red; font-size: 12px; margin-top: 8px;">Enter
+                                your email</p>
+                        </div>
+                        <div style="width: 50%;">
+                            <input type="text" placeholder="Postal code (optional) " >
+
+
+                        </div>
+                    </div>
+                    <div>
+                        <input type="number" placeholder="Phone number" id="phone">
+                        <p class="hide error " id="phoneError" style="color: red; font-size: 12px; margin-top: 8px;">Enter
+                            your email</p>
+
+                    </div>
+                    <div>
+                        <label class="checkbox-container">
+                            <input class="custom-checkbox" checked="" type="checkbox">
+                            <span class="checkmark"> </span>
+                            <p style="font-size: 12px;">Save this information for next time</p>
+                        </label>
+                    </div>
+                </div>
+                <!-- Shipping Method  -->
+                <div class="method">
+                    <h3>Shipping Method</h3>
+                    <div class="flex space  ship">
+                        <p>Standard</p>
+                        <p>Rs 250.00</p>
+                    </div>
+                </div>
+                <button id="submit">Complete Order</button>
+            </form>
+        </div>
+        <!-- Right Box  -->
+        <div class="right">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit dolorem sed autem fugiat eum asperiores,
+            possimus nemo quaerat, saepe eaque maxime porro ab illo harum provident dignissimos beatae rerum ex.
+            Quisquam beatae aliquid eum excepturi eaque? Placeat nam eligendi blanditiis voluptas minima odio rem
+            voluptate sint quia repellat, ad doloribus?
+        </div>
+    </div>
+
+
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
